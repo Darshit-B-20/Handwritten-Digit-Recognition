@@ -1,0 +1,9 @@
+scikit-learn
+joblib
+numpy
+pandas
+matplotlib
+seaborn
+streamlit
+streamlit-drawable-canvas
+pillow
